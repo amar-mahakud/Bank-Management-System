@@ -64,3 +64,6 @@ bank.exe
   `Account` class.
 - No input validation is performed (e.g., negative deposit/withdrawal
   amounts, non-numeric input for account number).
+
+  Author Amar
+  Developed as part of the Thiranex Internship Program.
